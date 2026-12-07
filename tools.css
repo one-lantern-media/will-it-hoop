@@ -72,3 +72,6 @@
   .wih-f input{width:6.2em}
 }
 @media print{.wih-dock,.wih-chips{display:none}}
+
+/* Reviewer R1, 3 Dec 2026: 44 px tap target for machine names (live via head CSS until the next repo upload) */
+.wih-mn a{display:inline-flex;align-items:center;min-height:44px}
