@@ -75,3 +75,32 @@
 
 /* Reviewer R1, 3 Dec 2026: 44 px tap target for machine names (live via head CSS until the next repo upload) */
 .wih-mn a{display:inline-flex;align-items:center;min-height:44px}
+/* Machine finder (11 Dec 2026). Full width of the page column; inputs fill their cells. */
+.wmf-form{background:var(--wih-card);border:1px solid var(--wih-line);border-radius:var(--wih-radius);padding:18px}
+.wmf-size{border:0;margin:0 0 14px;padding:0;min-width:0}
+.wmf-seg{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.wmf-seg label{position:relative;flex:1 1 150px}
+.wmf-seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.wmf-seg span{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 14px;border:1.5px solid var(--wih-line);border-radius:8px;font-weight:600;text-align:center}
+.wmf-seg input:checked+span{background:var(--wih-ink);color:var(--wih-bg);border-color:var(--wih-ink)}
+.wmf-seg input:focus-visible+span,.wmf-chk input:focus-visible+span{outline:2px solid var(--wih-focus);outline-offset:3px}
+.wmf .wmf-design,.wmf .wmf-band{display:none}
+.wmf[data-size="design"] .wmf-design,.wmf[data-size="band"] .wmf-band{display:block}
+.wmf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 16px;margin:0 0 6px}
+.wmf-f{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:14px;min-width:0}
+.wmf-f select{width:100%;min-height:48px;padding:0 12px;border:1.5px solid var(--wih-ink);border-radius:8px;background:var(--wih-bg);color:var(--wih-ink);font-family:inherit;font-size:16px;font-weight:600;line-height:1.2}
+.wmf-f select:focus-visible{outline:2px solid var(--wih-focus);outline-offset:3px}
+.wmf-chk{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px;cursor:pointer}
+.wmf-chk input{width:20px;height:20px;flex:none;accent-color:var(--wih-ink)}
+.wmf-actions{margin:6px 0 0}
+.wmf-reset{min-height:44px;padding:0 16px;border:1px solid var(--wih-ink);border-radius:999px;background:transparent;color:var(--wih-ink);font-family:inherit;font-size:15px;font-weight:600;line-height:1;cursor:pointer}
+.wmf-out{margin-top:20px}
+.wmf-count{font-size:18px;margin:0 0 12px}.wmf-count b{font:700 28px/1 var(--wih-mono);margin-right:4px}
+.wmf-sub{display:block;font-size:14px;color:var(--wih-muted);margin-top:6px}
+.wmf .wmf-m{display:grid;grid-template-columns:170px minmax(0,1.3fr) minmax(0,1.2fr) minmax(0,1fr);gap:4px 16px;padding:12px 4px;border-bottom:1px solid var(--wih-line);align-items:baseline}
+.wmf .wmf-m>*{min-width:0}
+.wmf-n,.wmf-c,.wmf-k{grid-column:2/-1;font-size:14px;color:var(--wih-muted)}
+.wmf-k{display:inline-flex;align-items:center;min-height:44px;width:max-content;color:var(--wih-acc)}
+.wmf-d{display:inline-block;margin-left:4px;padding:2px 6px;border:1px solid var(--wih-muted);border-radius:4px;font-size:12px}
+@media (max-width:899px){.wmf .wmf-m{grid-template-columns:1fr}.wmf-n,.wmf-c,.wmf-k{grid-column:auto}.wmf .wih-row{gap:8px}}
+.wmf-hoop a{display:inline-flex;align-items:center;min-height:44px}
