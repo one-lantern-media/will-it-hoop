@@ -135,3 +135,9 @@
 .whs-a{display:inline-flex;align-items:center;min-height:44px;color:var(--wih-acc);font-weight:600}
 .whs-compact .whs-cards{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
 @media (max-width:420px){.whs-cards{grid-template-columns:1fr}.whs-go{flex:1 1 100%}}
+/* store line (21 Dec 2026) */
+.wsl{padding:16px;border:1px solid #D5D9DE;border-radius:14px;background:#fff;color:#1E2230}
+.wsl-n{margin:0 0 10px;font-size:14px;line-height:1.45;color:#4F5563}
+.wsl-a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:6px 16px;box-sizing:border-box;border:1.5px solid #1E2230;border-radius:10px;color:#1E2230;font-weight:700;text-align:center;text-decoration:none}
+.wsl-a:hover{background:#F1F3F2}
+.wsl-a:focus-visible{outline:3px solid #A3203B;outline-offset:3px}
